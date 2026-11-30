@@ -31,7 +31,7 @@ WebUI.click(findTestObject('Login/button_login'))
 
 WebUI.delay(2)
 
-not_run: WebUI.verifyElementVisible(findTestObject('Login/alert_error'))
+WebUI.verifyElementVisible(findTestObject('Login/alert_error'))
 
 WebUI.verifyElementText(findTestObject('Login/alert_error'), 'Invalid email or password')
 
