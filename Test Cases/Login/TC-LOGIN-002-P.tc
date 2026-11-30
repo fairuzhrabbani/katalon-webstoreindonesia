@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify that login successfully with role admin</description>
+   <name>TC-LOGIN-002-P</name>
+   <tag>Auth - Login</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c618bc11-4a73-45c6-b5e4-345a1465bbc1</testCaseGuid>
+</TestCaseEntity>

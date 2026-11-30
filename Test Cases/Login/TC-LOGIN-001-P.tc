@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify that login successfully with role user</description>
+   <name>TC-LOGIN-001-P</name>
+   <tag>Auth - Login</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9423052b-fedb-47a6-9853-b610f131272f</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify that login failed with invalid credential</description>
+   <name>TC-LOGIN-003-N</name>
+   <tag>Auth - Login</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2157855b-286b-4ac4-a033-3557898ef0ab</testCaseGuid>
+</TestCaseEntity>
