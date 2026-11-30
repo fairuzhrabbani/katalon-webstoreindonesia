@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify that login successfully with role user</description>
+   <name>LoginSteps</name>
+   <tag>Auth - Login</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>adb6090e-06fa-4aa1-8a4f-6865a693d1a3</testCaseGuid>
+</TestCaseEntity>

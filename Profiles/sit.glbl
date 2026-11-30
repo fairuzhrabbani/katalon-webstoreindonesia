@@ -14,4 +14,19 @@
       <initValue>['admin', 'user']</initValue>
       <name>role</name>
    </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>''</initValue>
+      <name>registerName</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>''</initValue>
+      <name>registerEmail</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>''</initValue>
+      <name>registerPassword</name>
+   </GlobalVariableEntity>
 </GlobalVariableEntities>
